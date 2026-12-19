@@ -1,0 +1,8 @@
+{
+  "appId": "com.etf.nisha",
+  "appName": "ETF NISHA",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
